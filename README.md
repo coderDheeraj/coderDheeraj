@@ -1,79 +1,59 @@
-<h1 align="center">Hi, I'm Dheeraj</h1>
+<h1 align="center">Hi, I'm Dheeraj Jangid 👋</h1>
 
 <h3 align="center">
-MCA AI & Data Science Student | Aspiring ML Engineer | Data Analytics Enthusiast
+MCA (AI & Data Science) | Aspiring Data Analyst & ML Engineer
 </h3>
 
 <p align="center">
-Passionate about building AI/ML projects, data dashboards, and modern web applications.
+I turn raw data into clear dashboards and insights, and build small automation tools with Python.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/dheeraj-jangid23501"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+  <a href="mailto:dheerajjangid23501@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
 ## About Me
 
-- Pursuing MCA with AI & Data Science specialization
-- Interested in Machine Learning, Data Analytics, and AI Projects
-- Skilled in Python, SQL, Power BI, Excel, and Data Visualization
-- Experienced in Web Development using HTML, CSS, JavaScript, and PHP
-- Currently learning:
-  - Machine Learning
-  - Data Analytics
-  - Scikit-Learn
-  - Model Building
+- 🎓 Final-year MCA (AI & Data Science) at Poornima University, Jaipur
+- 💼 Intern at Datansh Solutions Pvt. Ltd., Jaipur (2026)
+- 📊 Build dashboards in Power BI and Excel, and analyse data with Python and SQL
+- 🤖 Currently learning machine learning and model building with Scikit-Learn
+- 🚀 Open to **Data Analyst / Junior Data Scientist** roles (2027), Jaipur or remote
 
 ---
 
 ## Tech Stack
 
-### Languages
-Python • JavaScript • Java • C++ • SQL
+**Data & ML:** Python • Pandas • NumPy • Matplotlib • Scikit-Learn • SQL (MySQL)
 
-### Web Development
-HTML • CSS • JavaScript • PHP
+**BI & Reporting:** Power BI • DAX • Power Query • Excel (Pivot Tables, KPIs)
 
-### Data Analytics & ML
-Power BI • Excel • Pandas • NumPy • Matplotlib • Scikit-Learn
+**Web:** HTML • CSS • JavaScript • PHP
 
-### Database
-MySQL
-
-### Tools
-Git • GitHub • VS Code • Jupyter Notebook
+**Tools:** Git • GitHub Actions • Jupyter Notebook • VS Code
 
 ---
 
 ## Featured Projects
 
-### Spotify Music Analytics Dashboard
-Interactive Excel dashboard using Pivot Tables, Charts, KPIs, and Power Query to analyze music trends and popularity.
+### 🎬 Netflix Analysis with Power BI
+Power BI dashboard plus Python EDA on Netflix titles: genres, ratings, release trends and content growth.
+🔗 [Repository](https://github.com/coderDheeraj/NetflixAnalysis_with_PowerBI)
 
-Repository:
-https://github.com/coderDheeraj/Spotify-Music-Analytics
+### 🎵 Spotify Music Analytics Dashboard
+Excel dashboard on 100,000+ tracks using Pivot Tables, KPIs and Power Query to find genre and popularity trends.
+🔗 [Repository](https://github.com/coderDheeraj/Spotify-Music-Analytics)
 
----
-
-### Netflix Analysis with Power BI
-Power BI dashboard for Netflix dataset analysis including genres, ratings, release trends, and visual insights.
-
-Repository:
-https://github.com/coderDheeraj/NetflixAnalysis_with_PowerBI
+### 🤖 Telegram Tech News Bot
+Python bot that auto-posts the latest tech news to a Telegram channel on a schedule with GitHub Actions.
+🔗 [Repository](https://github.com/coderDheeraj/telegram_tech_news_bot) • [Channel](https://t.me/httpstmeRUgRBrTdTcdjN2U1)
 
 ---
 
-### Telegram Tech News Bot
-Python-based Telegram bot that automatically sends latest technology news updates to Telegram channels.
-
-Repository:
-https://github.com/coderDheeraj/telegram_tech_news_bot
-
-Telegram Channel:
-https://t.me/httpstmeRUgRBrTdTcdjN2U1
-
----
-
-
-## GitHub Statistics
+## GitHub Stats
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=coderDheeraj&theme=tokyonight&hide_border=true" />
@@ -81,16 +61,6 @@ https://t.me/httpstmeRUgRBrTdTcdjN2U1
 
 ---
 
-## Connect With Me
-
-GitHub:
-https://github.com/coderDheeraj
-
-LinkedIn:
-https://www.linkedin.com/in/dheeraj-jangid-b24178340/
-
----
-
 ## Motto
 
-> "Not in one day. Not with one step. But one day, I’ll become unstoppable."
+> "Not in one day. Not with one step. But one day, I'll become unstoppable."
