@@ -86,12 +86,5 @@ Sentiment classifier for Hinglish YouTube comments. TF-IDF baseline vs fine-tune
 
 ---
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=coderDheeraj&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 <p align="center"><i>"Not in one day. Not with one step. But one day, I'll become unstoppable."</i></p>
