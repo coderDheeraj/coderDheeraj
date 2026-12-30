@@ -71,8 +71,7 @@ Ingests GH Archive hourly files and the live GitHub events API into DuckDB, buil
 ### Hinglish Comment Classifier | NLP
 Sentiment classifier for Hinglish YouTube comments. TF-IDF baseline vs fine-tuned MuRIL, tested on videos the model never saw, with error analysis on sarcasm.
 `Python` `scikit-learn` `Transformers` `MuRIL` `streamlit`
-🔗 [Repository](https://github.com/coderDheeraj/hinglish-comment-classifier) • [Live Dashboard]([https://app-pulse-te83rgfrtr5case82t74ve.streamlit.app/](https://hinglish-comment-classifier-7fjbgohhca3zhg358ao3hp.streamlit.app/))
-🔗 [Repository](https://github.com/coderDheeraj/hinglish-comment-classifier) • [Live Dashboard]()
+🔗 [Repository](https://github.com/coderDheeraj/hinglish-comment-classifier)  • [Live Dashboard](https://hinglish-comment-classifier-7fjbgohhca3zhg358ao3hp.streamlit.app/)
 
 ### More
 - [Netflix Data Analysis](https://github.com/coderDheeraj/NetflixAnalysis_with_PowerBI) | Python EDA + Power BI dashboard
