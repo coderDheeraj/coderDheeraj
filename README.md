@@ -85,6 +85,3 @@ Sentiment classifier for Hinglish YouTube comments. TF-IDF baseline vs fine-tune
 - **Full-stack web app** with a REST API, database and deployed frontend
 
 ---
-
-
-<p align="center"><i>"Not in one day. Not with one step. But one day, I'll become unstoppable."</i></p>
